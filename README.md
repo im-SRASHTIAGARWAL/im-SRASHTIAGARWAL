@@ -1,110 +1,125 @@
-# Hi, I'm Srashti Agarwal 👋
+# Hi, I'm Srashti Agarwal! 👋
 
-### ECE Student | Aspiring Software Developer | Data Analytics Enthusiast
+### Electronics & Communication Engineering Student | Aspiring Software Developer
 
-I'm an Electronics and Communication Engineering student passionate about software development, problem-solving, and data analytics. I enjoy building practical projects, exploring new technologies, and continuously improving my technical skills.
+I'm an ECE undergraduate passionate about software development, problem-solving, and building practical projects. I enjoy exploring new technologies and turning ideas into working applications.
 
-- 🎓 B.Tech in Electronics and Communication Engineering
-- 💻 Practising Data Structures and Algorithms in C++
-- 📊 Building Python-based data analysis projects
-- 🌱 Currently improving my SQL, problem-solving, and software development skills
-- 🎯 Open to Software Development and Data Analytics internship opportunities
+- 🎓 B.Tech in Electronics & Communication Engineering
+- 💻 Interested in Software Development and Data Analytics
+- 🌱 Currently strengthening my DSA, C++, SQL and full-stack development skills
+- 🚀 Building projects that combine problem-solving with practical implementation
+- 🎯 Goal: To become a skilled Software Development Engineer
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
-**Programming & Data Analysis**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+**Programming Languages**
+- C
+- C++
+- Python
+- JavaScript
 
 **Web Development**
+- HTML
+- CSS
+- JavaScript
+- FastAPI
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Databases & Tools**
+- SQL
+- PostgreSQL
+- SQLite
+- Git & GitHub
+- VS Code
+- Google Colab
+- Jupyter Notebook
 
-**Tools & Testing**
+**Libraries & Technologies**
+- Pandas
+- Matplotlib
+- Pytest
+- SQLAlchemy
+- JWT Authentication
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Cadence Virtuoso](https://img.shields.io/badge/Cadence_Virtuoso-CC0000?style=for-the-badge)
+**Core Interests**
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Full-Stack Development
+- Data Analytics
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. NCR Ride Booking Data Analysis
-**Tech Stack:** Python, Pandas, Matplotlib, Pytest, Git
+### 1. TaskFlow – Full-Stack Task Management Application
 
-- Analysed 150,000 ride-booking records to understand booking outcomes and cancellation patterns.
-- Generated booking-status summaries, cancellation reports, and pickup-location performance analysis.
-- Created visualisations to explore unsuccessful bookings and cancellation reasons.
-- Used automated tests to validate analytical functions.
+A full-stack task management application built to organize daily tasks with authentication, task tracking, categories, and analytics.
 
-🔗 [View Project on GitHub](https://github.com/im-SRASHTIAGARWAL/ncr-ride-booking-analysis)
+**Tech Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, HTML, CSS, JavaScript, JWT
 
-### 2. Registration Form
-A responsive registration form with client-side validation and a clean user interface.
+**Key Features**
+- User registration and login with JWT authentication
+- Create, update, delete and manage tasks
+- Task categories and priority management
+- Due-date tracking
+- Dashboard analytics
+- Search, filters and sorting
+- Calendar-based task organization
+- PostgreSQL database integration
 
-🔗 [Live Demo](https://im-srashtiagarwal.github.io/registration-form/)
+🔗 [Live Application](https://thriving-nougat-abd826.netlify.app/)  
+🔗 [GitHub Repository](https://github.com/im-SRASHTIAGARWAL/TaskFLow)
 
-### 3. Survey Form
-A responsive survey form featuring input fields, dropdowns, radio buttons, and form validation.
+### 2. NCR Ride Booking Data Analysis
 
-🔗 [Live Demo](https://im-srashtiagarwal.github.io/survey-form/)
+A Python-based data analysis project focused on understanding ride-booking patterns and operational performance using a dataset of 150,000 records.
 
-### 4. Cafe Menu
-A cafe menu webpage built with HTML and CSS, featuring categorised menu items, pricing, and a styled layout.
+**Tech Stack:** Python, Pandas, Matplotlib, Pytest
 
-🔗 [Live Demo](https://im-srashtiagarwal.github.io/Cafe-menu/)
+**Key Features**
+- Data validation and cleaning
+- Booking-status analysis
+- Cancellation-reason analysis
+- Pickup-location performance reports
+- CSV report generation
+- Automated testing using Pytest
 
-### 5. Tribute Page
-A simple tribute webpage created using HTML and CSS.
+### 3. QPSK Modulation Simulation
 
-🔗 [Live Demo](https://im-srashtiagarwal.github.io/Tribute-page/)
+A communication systems project focused on simulating Quadrature Phase Shift Keying and understanding digital modulation behaviour.
 
-### 6. Basic Quiz
-A quiz project from my web development practice.
-
-🔗 Add the live demo link when available.
-
----
-
-## 📚 Currently Learning
-
-- Data Structures and Algorithms in C++
-- Object-Oriented Programming and core computer science fundamentals
-- SQL queries and database concepts
-- Python development, data analysis, and automated testing
-- Problem-solving and technical interview preparation
+**Tech Stack:** MATLAB, Digital Communication Systems
 
 ---
 
 ## 📊 Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Srashti_agarwal01/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/srashtiagarwal01/)
+- [LeetCode](https://leetcode.com/u/Srashti_agarwal01/)
+- [HackerRank](https://www.hackerrank.com/profile/srashtiagarwal01)
+- [GitHub](https://github.com/im-SRASHTIAGARWAL)
 
 ---
 
-## 📫 Connect With Me
+## 📈 GitHub Statistics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srashtiagarwal)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/im-SRASHTIAGARWAL)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=im-SRASHTIAGARWAL&show_icons=true&theme=tokyonight)
 
-✉️ **Email:** agarwalsrashtu@gmail.com
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=im-SRASHTIAGARWAL&layout=compact&theme=tokyonight)
 
 ---
 
-### ✨ A Little About Me
+## 💡 A Little More About Me
 
-I enjoy combining creativity with problem-solving, whether I'm building web pages, analysing data, or solving coding problems. I'm always looking for opportunities to learn, build, and grow as an engineer.
+- I enjoy solving coding problems and learning new technologies.
+- I believe in learning by building real-world projects.
+- I am continuously working on improving my technical and problem-solving skills.
 
-*Learning consistently. Building practically. Improving every day.* 🚀
+### Let's Connect!
+
+[GitHub](https://github.com/im-SRASHTIAGARWAL) • [LeetCode](https://leetcode.com/u/Srashti_agarwal01/) • [HackerRank](https://www.hackerrank.com/profile/srashtiagarwal01/)
+
+---
+
+⭐ *Thanks for visiting my profile!*
