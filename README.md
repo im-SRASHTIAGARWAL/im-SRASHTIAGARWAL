@@ -1,7 +1,6 @@
-<div align="center">
+![Srashti Agarwal - AI/ML Developer](./assets/profile-banner.png)
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0d9488,100:1e293b&height=200&section=header&text=Srashti%20Agarwal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=ECE%20Undergraduate%20%7C%20Aspiring%20AI%2FML%20Developer%20%26%20Software%20Engineer&descAlignY=60&descSize=17" width="100%" alt="Srashti Agarwal Banner" />
+<div align="center">
 
 <p>
   <a href="https://github.com/im-SRASHTIAGARWAL">
