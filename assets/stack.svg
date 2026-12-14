@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="Technical Skills Stack">
+  <defs>
+    <linearGradient id="st-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2bd9ff" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="916" height="266" rx="16" fill="#0b0a17" stroke="url(#st-border)" stroke-width="1.5"/>
+  <text x="30" y="38" fill="#f8fafc" font-family="Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2">TECHNICAL STACK &amp; TOOLS</text>
+
+  <!-- Card 1: Programming -->
+  <rect x="28" y="56" width="204" height="188" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="44" y="84" fill="#2bd9ff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">PROGRAMMING</text>
+  <text x="44" y="118" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• C++</text>
+  <text x="44" y="146" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• Python</text>
+  <text x="44" y="174" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• C</text>
+
+  <!-- Card 2: ML & Data Science -->
+  <rect x="248" y="56" width="204" height="188" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="264" y="84" fill="#2dd4bf" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">ML &amp; DATA SCIENCE</text>
+  <text x="264" y="118" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Machine Learning</text>
+  <text x="264" y="144" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Scikit-learn</text>
+  <text x="264" y="170" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• NumPy &amp; Pandas</text>
+  <text x="264" y="196" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">• Matplotlib</text>
+
+  <!-- Card 3: Web Dev -->
+  <rect x="468" y="56" width="204" height="188" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="484" y="84" fill="#a855f7" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">WEB DEVELOPMENT</text>
+  <text x="484" y="118" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• HTML5</text>
+  <text x="484" y="146" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• CSS3</text>
+  <text x="484" y="174" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• JavaScript</text>
+  <text x="484" y="202" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13.5">• FastAPI</text>
+
+  <!-- Card 4: Tools -->
+  <rect x="688" y="56" width="204" height="188" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="704" y="84" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">TOOLS &amp; ECE</text>
+  <text x="704" y="114" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">• Git &amp; GitHub</text>
+  <text x="704" y="138" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">• Google Colab</text>
+  <text x="704" y="162" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">• Jupyter Notebook</text>
+  <text x="704" y="186" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">• VS Code</text>
+  <text x="704" y="210" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12.5">• MATLAB · Cadence</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 110" width="920" height="110" role="img" aria-label="Connect With Me">
+  <defs>
+    <linearGradient id="cn-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2bd9ff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="916" height="106" rx="16" fill="#0b0a17" stroke="url(#cn-border)" stroke-width="1.5"/>
+  <text x="460" y="46" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="0.6">LET'S BUILD &amp; LEARN TOGETHER</text>
+  <text x="460" y="76" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Open to collaborating on AI/ML, Data Science, and Software Development projects.</text>
+</svg>

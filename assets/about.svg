@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="About Me and Current Learning">
+  <defs>
+    <linearGradient id="ab-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2bd9ff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="916" height="226" rx="16" fill="#0b0a17" stroke="url(#ab-border)" stroke-width="1.5"/>
+
+  <!-- Left Panel: About -->
+  <rect x="24" y="24" width="424" height="182" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="44" y="54" fill="#2bd9ff" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">// ABOUT ME</text>
+  <text x="44" y="84" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">B.Tech in Electronics &amp; Communication Engg.</text>
+  <text x="44" y="114" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· Passionate about AI/ML &amp; Data Science</text>
+  <text x="44" y="140" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· Strong focus on DSA &amp; Software Engineering</text>
+  <text x="44" y="166" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· Learning by building practical applications</text>
+
+  <!-- Right Panel: Current Focus -->
+  <rect x="472" y="24" width="424" height="182" rx="12" fill="#111326" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="492" y="54" fill="#2dd4bf" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">// CURRENT LEARNING FOCUS</text>
+  <text x="492" y="84" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Continuous Growth &amp; Problem-Solving</text>
+  <text x="492" y="114" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· End-to-end Machine Learning pipelines</text>
+  <text x="492" y="140" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· Python, C++, &amp; Data Structures / Algorithms</text>
+  <text x="492" y="166" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">· Deploying ML models with FastAPI &amp; Web UI</text>
+</svg>
